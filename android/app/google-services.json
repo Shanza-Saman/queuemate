@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "754718617942",
+    "project_id": "queuemate-19fdc",
+    "storage_bucket": "queuemate-19fdc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:754718617942:android:c73fe1b9a584ea8b13a6f7",
+        "android_client_info": {
+          "package_name": "com.example.queuemate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB33RIrflIqY7Fs-YMvt859u9H3k8poh4A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
